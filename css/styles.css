@@ -1324,3 +1324,15 @@ code[class*=language-],pre[class*=language-]{
     min-height: 0;
   }
 }
+
+.heartbeat-stanza {
+  display: flow-root;
+}
+
+.heartbeat-stanza::first-letter {
+  float: left;
+  font-family: Georgia, serif;
+  font-size: 3em;
+  line-height: 0.95;
+  margin-inline-end: 0.12em;
+}

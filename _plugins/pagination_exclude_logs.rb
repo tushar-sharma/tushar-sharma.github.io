@@ -8,8 +8,12 @@ module Jekyll
         LOG_TITLE_PATTERN = /\b(daily|weekly)\s+logs?\b/i
 
         def paginate(template, config, site_title, all_posts, all_tags, all_categories, all_locales)
-          if config["exclude_log_posts"]
-            filtered_posts = all_posts.reject { |post| log_post?(post) }
+          excluded_tags = Array(config["exclude_tags"])
+          if config["exclude_log_posts"] || !excluded_tags.empty?
+            filtered_posts = all_posts.reject do |post|
+              (config["exclude_log_posts"] && log_post?(post)) ||
+                Array(post.data["tags"]).intersect?(excluded_tags)
+            end
             all_posts = filtered_posts
             all_categories = PaginationIndexer.index_posts_by(filtered_posts, "categories")
             all_categories["posts"] = filtered_posts
