@@ -6,7 +6,7 @@ image: https://unsplash.com/photos/J0suKy48jfk/download?w=437
 thumb: https://unsplash.com/photos/J0suKy48jfk/download?w=437
 tags:
   - letters
-  - poem
+  - poetry
 name: heartbeat
 author: Tushar Sharma
 ---
