@@ -6,6 +6,12 @@ tools:
     accent: "sunset"
     description: "Paste a YouTube link and download mp3 audio file."
     cta: "Open tool"
+  - title: "URL Shortener"
+    url: "https://shorturl.randomwits.com/"
+    label: "Tool"
+    accent: "ocean"
+    description: "Create a short, shareable link from a long URL."
+    cta: "Open tool"
 
 spaces:
   - title: "Ball Hit"

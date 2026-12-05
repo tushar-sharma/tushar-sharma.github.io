@@ -16,6 +16,10 @@ tags:
 
 [Day 1 of Advent of System Design](https://www.devmaxx.dev/advent/day/1)
 
+<div style="text-align: center; margin: 20px 0;">
+  <a href="https://shorturl.randomwits.com/" target="_blank" rel="noopener noreferrer" style="display: inline-block; padding: 12px 24px; background-color: #17618a; color: #fff; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 18px;">Live Demo</a>
+</div>
+
 ## Problem Description
 
 Your marketing team wants short links for every ad campaign they run, with click counts. Your goal is to design the service that turns a long URL into a short one and sends people on their way.
