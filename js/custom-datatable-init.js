@@ -5,11 +5,8 @@ $(document).ready(function () {
         "bSort": true,
         pageLength: 10 ,
         "autoWidth": true,
-        "columns": [
-          null,
-          null,
-          {'searchable': false},
-          null
+        "columnDefs": [
+          { targets: 'exclude-from-search', searchable: false }
         ]
       };
 
@@ -40,4 +37,4 @@ $(document).ready(function () {
       $('#dtMaterial_wrapper select').addClass('mdb-select');
       $('#dtMaterial_wrapper .mdb-select').materialSelect();
       $('#dtMaterial_wrapper .dataTables_filter').find('label').remove();
-  });  
+  });

@@ -7,8 +7,9 @@
 - title: "Red Dead Redemption 2"
   hours_logged: 22.7 hrs
   pending: true
-  comments: "Works great on Steam Deck. You would fall in love with horse riding. Story feels cinematic."
-  notes: |
+  comments: |
+    Works great on Steam Deck. You would fall in love with horse riding. Story feels cinematic.
+
     **Steam Deck offline setup**
 
     Rockstar launcher requires you to be online everytime you launch the game, else you wil get an error - activation required. Fix : In Game settings, Go to settings- General and turn off 'Allow Red Dead Online Invites in Story Mode'
@@ -51,16 +52,18 @@
 
 - title: "Alan Wake 2"
   rating: 4
-  comments: "You need a GPU with mesh-shader support to run the game. The atmosphere is genuinely terrifying, and the cinematography in the cutscenes is top-tier."
-  notes: |
+  comments: |
+    You need a GPU with mesh-shader support to run the game. The atmosphere is genuinely terrifying, and the cinematography in the cutscenes is top-tier.
+
     The Mind Place is a clever system for organizing clues and objectives. Combat can feel a bit clunky, though enabling One-Shot Mode helps smooth the experience. Exploration in dark areas occasionally drags, but the overall presentation is stunning.
   abandoned: true
 
 - title: "Rayman Legends"
   rating: 5
   hours_logged: 26.3 hrs
-  comments: "One of the best platformers ever made. Fantastic background music and smooth, fun gameplay. Local co-op."
-  notes: |
+  comments: |
+    One of the best platformers ever made. Fantastic background music and smooth, fun gameplay. Local co-op.
+
     **Ubisoft launcher and Challenge mode**
 
     Ubisoft launcher requires you to be online to start the game. The `Challenge mode` is no longer available on Steam due to Ubisoft server shutdown <a href='https://www.ubisoft.com/en-us/help/purchases-and-rewards/article/decommissioning-of-online-services-for-older-legacy-ubisoft-games-n-to-z/000105855' target='_blank' rel='noopener'>details</a>.
@@ -89,14 +92,16 @@
 
 - title: "Inside"
   rating: 5
-  comments: "It's both cute and dystopian, with clever puzzles. The unsettling moments will stick with you long after you finish."
-  notes: |
+  comments: |
+    It's both cute and dystopian, with clever puzzles. The unsettling moments will stick with you long after you finish.
+
     The graphics are gorgeous, and the gameplay feels smooth and immersive. If you love puzzles wrapped in a dark, haunting atmosphere, this game is definitely for you!
 
 - title: "Dispatch"
   rating: 4
-  comments: "An interactive story gameplay. Feels like 911 call operator but for superheroes. You are suppose to discharge superheroes based on their abilities based on specific task."
-  notes: |
+  comments: |
+    An interactive story gameplay. Feels like 911 call operator but for superheroes. You are suppose to discharge superheroes based on their abilities based on specific task.
+
     Voice action has great production value. There's also mini hacking puzzle games in between
 
 - title: "Spiritfarer: Farewell Edition"
@@ -175,8 +180,9 @@
 - title: "The Witcher 3"
   rating: 5
   hours_logged: 45 hrs
-  comments: 'Great RPG where you play as a witcher haunted by dreams from his past. The story follows Geralt as he searches for his lost adopted daughter, Ciri, while also trying to reunite with the love of his life, Yennefer.'
-  notes: |
+  comments: |
+    Great RPG where you play as a witcher haunted by dreams from his past. The story follows Geralt as he searches for his lost adopted daughter, Ciri, while also trying to reunite with the love of his life, Yennefer.
+
     The gameplay is a mix of horseback riding, sword combat, and powerful magic.
 
 - title: "Sayonara Wild Hearts"
@@ -192,8 +198,9 @@
   comments: "Fun top down shooter game. The soundtrack is amazing. I binged played it."
 
 - title: "Heavy Rain"
-  comments: "Made by Quantic Dream, this is an interactive detective story where you play as a father trying to solve the mystery of his son's disappearance. Your choices matter, and many important moments rely on quick-time events (QTEs), which can be quite challenging."
-  notes: |
+  comments: |
+    Made by Quantic Dream, this is an interactive detective story where you play as a father trying to solve the mystery of his son's disappearance. Your choices matter, and many important moments rely on quick-time events (QTEs), which can be quite challenging.
+
     Some controls require you to shake the controller, which felt awkward and became tiring after a while. Despite that, the story kept me engaged from beginning to end.
   rating: 4
 
@@ -208,8 +215,9 @@
 
 - title: "Alice: Madness Returns"
   rating: 3 
-  comments: "Gothic inspired visuals are great, but puzzles feel repetitive."
-  notes: |
+  comments: |
+    Gothic inspired visuals are great, but puzzles feel repetitive.
+
     **Controls**
 
     Press `LT + A` to open the umbrella. Press `LB` to shrink and reveal hidden hints.
@@ -217,16 +225,18 @@
 
 - title: "A Short Hike"
   rating: 5 
-  comments: "Indie game. It's cute short game where you play as a bird who needs to reach the top of the mountain to get reception for his phone. You improve your hike by collecting golden feathers."
-  notes: |
+  comments: |
+    Indie game. It's cute short game where you play as a bird who needs to reach the top of the mountain to get reception for his phone. You improve your hike by collecting golden feathers.
+
     **Graphics and controls**
 
     Change amount of pixalation in Options > Graphics > Pixel Size. Press A to glide. Played on Steam Deck.
 
 - title: "Max Payne III"
   rating: 4
-  comments: "Set in São Paulo, Brazil. Lot of cutscenes. Feels like Rambo on a shooting spree."
-  notes: |
+  comments: |
+    Set in São Paulo, Brazil. Lot of cutscenes. Feels like Rambo on a shooting spree.
+
     **Controls**
 
     `X` to take cover, `LT` to aim, `RT` to shoot, `LS` + `RB` to dive forward, `RS` to trigger bullet time, and `LS` (press) to crouch. Played on Steam Deck.
@@ -237,8 +247,9 @@
 
 - title: "Titanfall 2"
   rating: 5
-  comments: "One of the best FPS games out there. The combat feels incredible—whether you’re on foot or piloting a Titan, every battle is pure adrenaline. The story builds up beautifully, and the ending is nothing short of spectacular."
-  notes: |
+  comments: |
+    One of the best FPS games out there. The combat feels incredible—whether you’re on foot or piloting a Titan, every battle is pure adrenaline. The story builds up beautifully, and the ending is nothing short of spectacular.
+
     **Steam Deck launcher**
 
     The EA launcher can be a bit annoying—it insists on connecting to the internet every time you launch the game on steam deck, and occasionally you’ll get a blank screen. A quick restart usually fixes it, though.
@@ -287,8 +298,9 @@
 
 - title: "Risk of Rain 2"
   rating: 5
-  comments: "Each stage follows a simple loop: land on a planet, fight enemies, find the teleporter, and escape."
-  notes: |
+  comments: |
+    Each stage follows a simple loop: land on a planet, fight enemies, find the teleporter, and escape.
+
     **Steam Deck and teleporter settings**
 
     On Steam Deck, use Proton 9.0-4 if you run into gamepad issues. Also check Settings > Gameplay for options like `Enable Teleporter Particle Scaling` and `Teleporter Indicator`. These make the teleporter easier to spot during chaotic fights and heavy visual effects.
@@ -343,8 +355,9 @@
   rating: 0
   pending: true
   progress: 0
-  comments: "One of the best arcade racing games. You can blast off other cars with power-ups. Local co-op with split-screen."
-  notes: |
+  comments: |
+    One of the best arcade racing games. You can blast off other cars with power-ups. Local co-op with split-screen.
+
     **Controls**
 
     Press `B` to drift.
@@ -454,8 +467,9 @@
 - title: "FIFA 22"
   rating: 5
   hours_logged: "183 hrs"
-  comments: "I made a switch from FIFA 19. The gameplay feels better due to hyper motion technology. I mostly enjoy career mode with FC Barcelona team. Most of the players reach high rating if you give 'em enough playtime."
-  notes: |
+  comments: |
+    I made a switch from FIFA 19. The gameplay feels better due to hyper motion technology. I mostly enjoy career mode with FC Barcelona team. Most of the players reach high rating if you give 'em enough playtime.
+
     It support's Local co-op. Use Proton 9.0-4 if you face controller issues. Unlimited substituion is possible with a simple tweek on FIFA.exe file.
 
 - title: "Goat Simulator 3"
@@ -548,8 +562,9 @@
   progress: 100
   rating: 5
   hours_logged: "23 hrs"
-  comments: "It's a cool sci-fi action-adventure game set on the Moon. You play as Hugh and fight alongside Diana, an adorable android girl."
-  notes: |
+  comments: |
+    It's a cool sci-fi action-adventure game set on the Moon. You play as Hugh and fight alongside Diana, an adorable android girl.
+
     She’s so lovable that the game will make you want to adopt her as your daughter! Flying around with a jetpack is fun. One of the few games I cried at the end.
 
   # Mouse pi for hire

@@ -200,10 +200,10 @@
     text-underline-offset: 0.15em;
 }
 
-.game-notes-content {
-    margin-top: 0.5em;
+.game-comment > p {
+    margin: 0 0 0.5em;
 }
 
-.game-notes-content > :last-child {
+.game-comment > :last-child {
     margin-bottom: 0;
 }

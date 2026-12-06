@@ -30,7 +30,7 @@ author: Tushar Sharma
       <tr>
         <th class="th-sm">Title</th>
         <th class="th-sm">Rating</th>
-        <th class="th-sm">Time Logged</th>
+        <th class="th-sm exclude-from-search">Time Logged</th>
         <th class="th-sm">Comments</th>
       </tr>
     </thead>
@@ -101,15 +101,7 @@ author: Tushar Sharma
           {{ game.hours_logged | default: "-" }}
         </td>
         <td>
-          <div class="game-comment" id="game-comment-{{ forloop.index }}">
-            {{ game.comments }}{% if game.abandoned %} Abandoned.{% endif %}
-            {% if game.notes and game.notes != empty %}
-              <div class="game-notes-content">
-                {{ game.notes | markdownify }}
-              </div>
-            {% endif %}
-          </div>
-          <button class="game-comment-toggle" type="button" aria-controls="game-comment-{{ forloop.index }}" aria-expanded="false" hidden>read more...</button>
+          {% include comment-preview.html comments=game.comments index=forloop.index abandoned=game.abandoned %}
         </td>
       </tr>
       {% endfor %}
@@ -119,31 +111,7 @@ author: Tushar Sharma
     </tfoot>
   </table>
 
-<script>
-  if ('ResizeObserver' in window && CSS.supports('-webkit-line-clamp', '3')) {
-    const commentObserver = new ResizeObserver(entries => {
-      for (const { target: comment } of entries) {
-        const button = comment.nextElementSibling;
-        if (!comment.clientWidth || button.getAttribute('aria-expanded') === 'true') continue;
-
-        button.hidden = comment.scrollHeight <= comment.clientHeight;
-      }
-    });
-
-    document.querySelectorAll('#dtMaterial .game-comment').forEach(comment => {
-      const button = comment.nextElementSibling;
-      comment.classList.add('game-comment-preview');
-      commentObserver.observe(comment);
-
-      button.addEventListener('click', () => {
-        const expanded = button.getAttribute('aria-expanded') === 'false';
-        comment.classList.toggle('game-comment-preview', !expanded);
-        button.setAttribute('aria-expanded', String(expanded));
-        button.textContent = expanded ? 'read less' : 'read more...';
-      });
-    });
-  }
-</script>
+<script src="{{ root_url }}/js/comment-preview.js"></script>
   
 
 <br><br>

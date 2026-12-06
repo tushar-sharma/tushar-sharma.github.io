@@ -1,0 +1,5 @@
+<div class="game-comment" id="game-comment-{{ include.index }}">
+  {{ include.comments | default: "" | markdownify }}
+  {% if include.abandoned %}<span>Abandoned.</span>{% endif %}
+</div>
+<button class="game-comment-toggle" type="button" aria-controls="game-comment-{{ include.index }}" aria-expanded="false" hidden>read more...</button>

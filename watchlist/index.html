@@ -30,7 +30,6 @@ author: Tushar Sharma
       <tr>
         <th class="th-sm">Title</th>
         <th class="th-sm">Rating</th>
-        <th class="th-sm">Platform</th>
         <th class="th-sm">Comments</th>
       </tr>
     </thead>
@@ -73,10 +72,8 @@ author: Tushar Sharma
           {% endif %}
         </td>
         <td>
-          {{ item.platform }}
+          {% include comment-preview.html comments=item.comments index=forloop.index %}
         </td>
-        <td>{{ item.comments }}</td>
-      </tr>
       </tr>
       {% endfor %}
     </tbody>
@@ -84,6 +81,8 @@ author: Tushar Sharma
     <tfoot>
     </tfoot>
   </table>
+
+<script src="{{ root_url }}/js/comment-preview.js"></script>
   
 
 <br><br>
@@ -94,11 +93,6 @@ author: Tushar Sharma
     <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span>Meh</p>
     <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span>One time watch</p>
     <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span> - Highly recommended</p>
-    <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span>Watch before you die
+    <p><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span><span class="fa fa-star checked"></span>Watch before you die</p>
+  </div>
 <div style="border:none;" id="Pagination" class="pagination"></div>
-
-<script>
-  $(document).ready(function () {
-    customDataTableInit("#dtMaterial");
-  });
-</script>
