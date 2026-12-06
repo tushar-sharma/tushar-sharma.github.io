@@ -7,7 +7,7 @@
 - title: "Red Dead Redemption 2"
   hours_logged: 22.7 hrs
   pending: true
-  comments: "Works great on Steam Deck. Riding through the open world on horseback really captures the feeling of being a cowboy. The dialogue is excellent, and the whole experience feels cinematic. Offline on Steam deck: Rockstar launcher requires you to be online everytime you launch the game, else you wil get an error - activation required. Fix : In Game settings, Go to settings- General and turn off 'Allow Red Dead Online Invites in Story Mode'"
+  comments: "Works great on Steam Deck. You would fall in love with horse riding. Story feels cinematic. How to get play offline on Steam deck: Rockstar launcher requires you to be online everytime you launch the game, else you wil get an error - activation required. Fix : In Game settings, Go to settings- General and turn off 'Allow Red Dead Online Invites in Story Mode'"
 
 - title: "Aurelia"
   pendintg: true
@@ -407,73 +407,13 @@
 
 - title: "FIFA 22"
   rating: 5
-  hours_logged: "170 hrs"
-  comments: "I made a switch from FIFA 19. The gameplay is little better due to hyper motion technology. I mostly enjoy career mode with FC Barcelona team. It support's Local co-op. Use Proton 9.0-4 if you face controller issues."
-
-- title: "Cult of the Lamb"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "The Elder Scrolls V: Skyrim"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Yakuza 0"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Batman: Arkham City GOTY"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Batman™: Arkham Knight"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Dishonored"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Fallout 4"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "Five Hearts Under One Roof"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "The Last of Us Part I"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
-- title: "The Last of Us Part II Remastered"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
+  hours_logged: "183 hrs"
+  comments: "I made a switch from FIFA 19. The gameplay feels better due to hyper motion technology. I mostly enjoy career mode with FC Barcelona team. Most of the players reach high rating if you give 'em enough playtime. It support's Local co-op. Use Proton 9.0-4 if you face controller issues. Unlimited substituion is possible with a simple tweek on FIFA.exe file."
 
 - title: "Goat Simulator 3"
   rating: 0
   pending: true
-  comments: ""
+  comments: "Silly goat game but was too boring for me. May be i'll try again in future. Abandoned."
   progress: 0
 
 - title: "Castle Crashers"
@@ -486,30 +426,10 @@
   rating: 4
   comments: "Point and click. Short funny game of six episodes where you can choose hilarious actions as you progress through the story. For Steam deck, change layout to Keyboard(WASD) and use bluetooth mouse."
 
-- title: "Horizon Chase Turbo"
-  pending: true
-  progress: 0
-  comments: "Local co-op."
-
-- title: "Enter the Gungeon"
-  pending: true
-  comments: "Local co-op."
-  progress: 0
-
-- title: "Distance"
-  pending: true
-  comments: "Local co-op."
-  progress: 0
-
 - title: "Paint the town red"
   pending: true
   comments: "Change setting in `settings/language.txt`."
   progress: 0
-
-- title: "Make way"
-  pending: true
-  progress: 0
-  comments: "Local co-op."
 
 - title: "Buckshot Roulette"
   pending: true
@@ -519,7 +439,7 @@
 - title: "Genital Jousting"
   pending: true
   progress: 0
-  comments: "Local co-op."
+  comments: "Adult game. Had nice vibe but I didn't like watching too many dicks. Abandoned."
 
 - title: "Lovers in a Dangerous Spacetime"
   pending: true
@@ -536,15 +456,10 @@
   progress: 0
   comments: "Free to play. Local co-op."
 
-- title: "Ultimate Chicken Horse"
-  pending: true
-  progress: 0
-  comments: "Local co-op."
-
 - title: "Academy Love Saga: Tennis Angels EX"
   pending: true
   progress: 0
-  comments: "Steam deck: Use proton hotfix."
+  comments: "Adult game. Steam deck: Use proton hotfix."
 
 - title: "Ace Combat 7: Skies Unkown"
   rating: 5
@@ -575,7 +490,7 @@
 - title: "Opus: Prism Break"
   pending: true
   progress: 0
-  comments: ""
+  comments: "Cozy photographic game. However dialogue became boring and repetitive for me. Abandoned."
 
 - title: "PRAGMATA"
   progress: 100
@@ -741,3 +656,15 @@
 # Bugsnax
 # Fear the spotlight
 # Yellow Taxi Goes Vroom
+# Cult of the Lamb
+# The Elder Scrolls V: Skyrim
+# Yakuza 0
+# Batman: Arkham City GOTY
+# Batman™: Arkham Knight
+# Dishonored
+# Fallout 4"
+# The Last of Us Part I
+# The Last of Us Part II Remastered
+# Enter the Gungeon
+# Distance 
+# "Ultimate Chicken Horse
