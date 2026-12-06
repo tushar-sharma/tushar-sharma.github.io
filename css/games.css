@@ -180,3 +180,30 @@
 .disclaimer-stars {
     color: rgb(51, 153, 204);
 }
+
+.game-comment-preview {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
+
+.game-comment-toggle {
+    margin-top: 0.35em;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #376d91;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.game-notes-content {
+    margin-top: 0.5em;
+}
+
+.game-notes-content > :last-child {
+    margin-bottom: 0;
+}
