@@ -320,6 +320,7 @@
 - title: "Don Bradman Cricket 14"
   rating: 4
   hours_logged: 57
+  pending: true
   comments: "Descent cricket game. Error: You must be online in order to play Don Bradman Cricket 14. Fix : Use older proton like Proton 5.0-10"
 
 - title: "Joe Danger 2: The Movie"
@@ -471,8 +472,8 @@
   progress: 0
 
 - title: "FIFA 22"
-  rating: 5
   hours_logged: "183 hrs"
+  pending: true
   comments: |
     I made a switch from FIFA 19. The gameplay feels better due to hyper motion technology. I mostly enjoy career mode with FC Barcelona team. Most of the players reach high rating if you give 'em enough playtime.
 
