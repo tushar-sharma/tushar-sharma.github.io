@@ -183,14 +183,6 @@
   rating: 4
   comments: "Fun wrecking racing game. You can race like a sofa or a lawnmower."
 
-- title: "The Witcher 3"
-  rating: 5
-  hours_logged: 45 hrs
-  comments: |
-    Great RPG where you play as a witcher haunted by dreams from his past. The story follows Geralt as he searches for his lost adopted daughter, Ciri, while also trying to reunite with the love of his life, Yennefer.
-
-    The gameplay is a mix of horseback riding, sword combat, and powerful magic.
-
 - title: "Sayonara Wild Hearts"
   rating: 3
   comments: "It's a rhythm game with great soundtrack. However, gameplay was unique but too short for the pricel."
@@ -480,11 +472,8 @@
     It support's Local co-op. Use Proton 9.0-4 if you face controller issues. Unlimited substituion is possible with a simple tweek on FIFA.exe file.
 
 - title: "Goat Simulator 3"
-  rating: 0
-  pending: true
   comments: "Silly goat game but was too boring for me. May be i'll try again in future."
   abandoned: true
-  progress: 0
 
 - title: "Castle Crashers"
   rating: 0
@@ -535,13 +524,14 @@
 - title: "Ace Combat 7: Skies Unkown"
   rating: 5
   hours_logged: "34 hrs"
-  comments: "The campaign mode is excellent, and the aircraft maneuvering feels great. Tip: During missions, you can return to the fleet to refuel and restock weapons."
+  comments: "The campaign mode is excellent, and the aircraft maneuvering feels great. Tip: During missions, you can return to the fleet to refuel and restock weapons. Too tough for me."
+  abandoned: true
 
 - title: "Persona 4 Golden"
   pending: true
   progress: 0
   hours_logged: "10 hrs"
-  comments: "Used Proton 9.0-4 on Steam deck."
+  comments: "Dungeon fights were boring for me. Used Proton 9.0-4 on Steam deck."
   abandoned: true
 
 - title: "Rhythm doctor"
