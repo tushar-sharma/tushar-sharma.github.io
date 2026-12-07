@@ -5,7 +5,7 @@
   comments: "Difficult platformer game. Background story and audio is great."
 
 - title: "Red Dead Redemption 2"
-  hours_logged: 22.7 hrs
+  hours_logged: 37 hrs
   pending: true
   comments: |
     Works great on Steam Deck. You would fall in love with horse riding. Story feels cinematic.
@@ -319,7 +319,7 @@
 
 - title: "Don Bradman Cricket 14"
   rating: 4
-  hours_logged: 41.3
+  hours_logged: 57
   comments: "Descent cricket game. Error: You must be online in order to play Don Bradman Cricket 14. Fix : Use older proton like Proton 5.0-10"
 
 - title: "Joe Danger 2: The Movie"
