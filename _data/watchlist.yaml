@@ -281,6 +281,11 @@
   rating: 5
   comments: "An underrated Indian movie about magic and realism. The movies has a slow beginning but eventually the makes up for a great ending."
 
+- title: "You Can See Everything"
+  pending: true
+  progress: 0
+  comments: "Documentary film about Elizabeth Holmes."
+
 # Kaguya-sama: Love Is War
 # Bocchi the Rock!
 # Hyderbad Blues
