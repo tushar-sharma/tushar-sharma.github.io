@@ -226,7 +226,7 @@
 - title: "Oxygen: The molecule that made the world"
   author: "Nick Lane"
   rating: 0
-  progress: 0
+  progress: 10
   pending: true
   comments: "<a href='/blog/ review-oxygen-the-molecule-that-made-the-world' target='_blank'>Notes</a>"
 
@@ -495,3 +495,4 @@
 # Build Your Own Database From Scratch in Go James Smith
 # Database Internals by Alex Petrov
 # Building bitcoin in Rust by Lukáš Hozda
+# Air-Borne: The Hidden History of the Life We Breathe

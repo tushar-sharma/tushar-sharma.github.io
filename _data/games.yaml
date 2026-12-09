@@ -439,18 +439,6 @@
   progress: 0
   comments: ""
 
-- title: "GTA 5"
-  rating: 0
-  pending: true
-  progress: 0
-  comments: ""
-
-- title: "Assassin's Creed IV: Black Flag"
-  rating: 0
-  pending: true
-  comments: ""
-  progress: 0
-
 - title: "FIFA 19"
   rating: 5
   pending: true
@@ -483,11 +471,6 @@
   pending: true
   comments: "Change setting in `settings/language.txt`."
   progress: 0
-
-- title: "Buckshot Roulette"
-  pending: true
-  progress: 0
-  comments: "If game crashes, add this in launch option: `--rendering-driver opengl3`"
 
 - title: "Genital Jousting"
   pending: true
@@ -558,6 +541,10 @@
 
     She’s so lovable that the game will make you want to adopt her as your daughter! Flying around with a jetpack is fun. One of the few games I cried at the end.
 
+# Rayman Legends Retold
+# GTA 6
+# GTA 5 
+# Clive Barker's Hellraiser: Revival
 # Mouse pi for hire
 # DOOM (2016) buy at 1.99
 # DOOM Eternal buy at 3.99
@@ -595,7 +582,6 @@
 # Bitburner
 # NIGHT-RUNNERS PROLOGUE
 # Geometry Dash
-# 5D Chess With Multiverse Time Travel
 # Bopl Battle
 # The Drifter
 # Frog Detective 3: Corruption at Cowboy County
@@ -662,15 +648,14 @@
 # Neon White
 # Inscryption
 # and Roger
-# OneShot
 # The Binding of Isaac: Rebirth
+# Celeste
 # SIGNALIS
 # ULTRAKILL
 # POSTAL: Brain Damaged
 # CRUEL
 # The Stanley Parable
 # Hollow Knight
-# Celeste
 # Koira
 # OMRI
 # Alba: A Wildlife Adventure
@@ -729,7 +714,6 @@
 # Waterpark Simulator
 # Professor Layton and the New World of Steam
 # Witcher 3 remastered
-# Clive Barker's Hellraiser: Revival
 # Esoteric Ebb
 # The Wolf Among Us Remastered
 # Hades II
@@ -751,3 +735,14 @@
 # Happy Endings
 # OMRI 
 # Delatune
+# OneShot
+# 5D Chess With Multiverse Time Travel
+# Subnautica 2
+# Ghostbusters: The Video Game Remastered
+# The Outlast Trials
+# FATAL FRAME II: Crimson Butterfly REMAKE
+# Attack on Titan 2 - A.O.T.2
+# Devil May Cry 5
+# Horse Racing Manager
+# Horses of Hoofprint Bay
+# Two Point Museum
