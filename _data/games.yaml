@@ -20,6 +20,12 @@
   comments: |
      Great cozy game if you are feeling cold. Not suited for you if you hate burning things on fire.
 
+- title: "Lok digital"
+  hours_logged: 2 hrs 
+  pending: true 
+  comments: |
+     Nice puzzle game. The background music is cozy.
+
 - title: "Aurelia"
   pending: true
   hours_logged: 4.5 hrs 
@@ -630,7 +636,6 @@
 # Day of the Tentacle Remastered
 # METAL GEAR RISING: REVENGEANCE
 # Devil May Cry 5
-# LOK Digital
 # Metroid Dread
 # The Forgotten City
 # Deathloop
@@ -747,3 +752,6 @@
 # Horses of Hoofprint Bay
 # Two Point Museum
 # A hat in Time
+# The Karters 2: Turbo Charged
+# ALBA A Wildlife Adventure
+# OFF
