@@ -269,6 +269,13 @@
   notes: "Quick state inspection"
   category: "car"
 
+- name: "Banana Bungalow Maui Hostel"
+  notes: "Good co-ed budget option with a hostel feel. The location is nice, though you may hear street noise at night if your room faces the street."
+  address: "310 N Market St, Wailuku, HI 96793"
+  category: lodging
+  map_link: "https://www.google.com/maps/search/?api=1&query=310+N+Market+St,+Wailuku,+HI+96793"
+  city: "Maui, Hawaii"
+
 # Valle de la Luna (Chile)
 # INSANE Grassland Slide In Inner Mongolia, China
 # Rokusan Angel (Burlesque Tokyo)
