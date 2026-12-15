@@ -281,6 +281,13 @@
   category: activity
   city: "Maui, Hawaii"
 
+- name: "Wailuku Coffee Company"
+  notes: "Good coffee and food. The tuna sandwich and Berry & Yogurt Parfait were great."
+  address: "26 N Market St, Wailuku, HI 96793"
+  category: food
+  map_link: "https://www.google.com/maps/search/?api=1&query=26+N+Market+St,+Wailuku,+HI+96793"
+  city: "Maui, Hawaii"
+
 # Valle de la Luna (Chile)
 # INSANE Grassland Slide In Inner Mongolia, China
 # Rokusan Angel (Burlesque Tokyo)
