@@ -276,6 +276,11 @@
   map_link: "https://www.google.com/maps/search/?api=1&query=310+N+Market+St,+Wailuku,+HI+96793"
   city: "Maui, Hawaii"
 
+- name: "Keopuolani Regional Park"
+  notes: "Nice place to go for a run or a walk, with a nice oceanfront view."
+  category: activity
+  city: "Maui, Hawaii"
+
 # Valle de la Luna (Chile)
 # INSANE Grassland Slide In Inner Mongolia, China
 # Rokusan Angel (Burlesque Tokyo)
