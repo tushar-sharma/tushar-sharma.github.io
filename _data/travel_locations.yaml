@@ -216,3 +216,15 @@
   lat: 18.1497
   lng: -65.4425
   kind: visited
+- name: "Maui, Hawaii"
+  lat: 20.800
+  lng: -156.333
+  kind: visited
+- name: "Big Island, Hawaii"
+  lat: 19.567
+  lng: -155.500
+  kind: visited
+- name: "Honolulu, Hawaii"
+  lat: 21.3167
+  lng: -157.8667
+  kind: visited
