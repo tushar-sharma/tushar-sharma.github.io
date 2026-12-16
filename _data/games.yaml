@@ -20,6 +20,14 @@
   comments: |
      Great cozy game if you are feeling cold. Not suited for you if you hate burning things on fire.
 
+- title: "Deltarune"
+  hours_logged: 1 hrs 
+  pending: true 
+  abandoned: true
+  comments: |
+     I loved undertale. This is from same developer Toby Fox. I got bored but may visit again in the future.
+
+
 - title: "Lok digital"
   hours_logged: 2 hrs 
   pending: true 
@@ -644,7 +652,6 @@
 # Ori and the Will of the Wisps
 # Kenshi
 # Palworld
-# DELTARUNE
 # Child of Light
 # Fallout: New Vegas
 # Lethal League Blaze
