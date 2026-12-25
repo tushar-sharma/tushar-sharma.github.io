@@ -26,7 +26,7 @@ author: Tushar Sharma
 <!-- heading -->
 <h1 class="entry-title">Bookshelf</h1>
 
-  <table id="dtMaterial" class="table table-striped" cellspacing="0" width="100%">
+  <table id="dtMaterial" class="table table-striped" cellspacing="0" width="100%" data-default-order="[]">
     <thead>
       <tr>
         <th class="th-sm">Title</th>
@@ -37,7 +37,10 @@ author: Tushar Sharma
     </thead>
   
     <tbody>
-      {% for book in site.data.books %}
+      {% assign completed_books = site.data.books | where: "pending", false %}
+      {% assign pending_books = site.data.books | where: "pending", true | sort: "progress", "first" | reverse %}
+      {% assign bookshelf_books = completed_books | concat: pending_books %}
+      {% for book in bookshelf_books %}
       <tr>
         <td>{{ book.title }}</td>
         <td>{{ book.author }}</td>
