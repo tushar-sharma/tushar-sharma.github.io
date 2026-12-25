@@ -13,7 +13,10 @@ $(document).ready(function () {
     var defaultOrderColumn = $table.data('default-order-column');
     var defaultOrderDirection = $table.data('default-order-direction') || 'asc';
 
-    if (defaultOrderColumn !== undefined) {
+    var defaultOrder = $table.data('default-order');
+    if (defaultOrder !== undefined) {
+      dataTableOptions.order = defaultOrder;
+    } else if (defaultOrderColumn !== undefined) {
       dataTableOptions.order = [[Number(defaultOrderColumn), defaultOrderDirection]];
     }
 
