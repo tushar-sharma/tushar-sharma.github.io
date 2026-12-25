@@ -407,7 +407,7 @@
   rating: 0
   pending: true
   progress: 0
-  comments: "Recommended by [Tom White](https://www.tomwhitenoise.com/bookshelf)"
+  comments: "Recommended by <a href='https://www.tomwhitenoise.com/bookshelf' target='_blank'>Tom White</a>"
 
 
 - title: "The Doors of Perception"
