@@ -4,6 +4,12 @@
   progress: 1
   comments: "Difficult platformer game. Background story and audio is great."
 
+- title: "Tennis Elbow 4"
+  hours_logged: 4 hours
+  pending: true
+  progress: 1
+  comments: "Realistic tennis game. It needs patience but once you get hang of it, it's rewarding."
+
 - title: "Red Dead Redemption 2"
   hours_logged: 44 hrs
   pending: true
@@ -29,10 +35,10 @@
 
 
 - title: "Lok digital"
-  hours_logged: 2 hrs 
+  hours_logged: 3 hrs 
   pending: true 
   comments: |
-     Nice puzzle game. The background music is cozy.
+     Great puzzle game. The background music is cozy.
 
 - title: "Aurelia"
   pending: true
