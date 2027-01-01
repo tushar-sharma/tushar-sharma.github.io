@@ -38,6 +38,8 @@ exclude:
 - Gemfile.lock
 - branch.txt
 - .gitignore
+- .env
+- ".env.*"
 - .jekyll-cache
 - encrypted/*.md
 - .staticrypt.json
