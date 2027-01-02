@@ -45,3 +45,16 @@ These are my learning notes and reflections while reading *The Staff Engineer's 
 - Get to know people on other teams. It's easier to work together when you already know each other.
 
 - **Brooks's law:** Adding people to a late software project can make it later. Onboarding and coordination take time.
+
+## Jan 1 , 2027
+
+
+### Is your company culture open or closed?
+
+**Closed.** Information is currency. You need permission to access most things. Your boss might lose trust in you if you share something confidential.
+
+**Open.** Most information is available by default. People might lose trust in you if you hold back information they need.
+
+You’ll have more impact if you choose a nascent project, help it over the finish line, and convince others to rally around it too.
+
+In academia, and old companies, they have clear hierarchy. Same set of people climb the rank together. Each person is like a node in crystal lattice, people around you are moving up, you also move up. 
